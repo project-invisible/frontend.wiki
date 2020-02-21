@@ -1,3 +1,8 @@
+## Architecture
+The application is separated into the map, the left sidebar and additional pages with static content that can be selected via the top navigation bar. For most actions users don't have to be logged in, as searching for universities or viewing the assesments of an university. Also the static content is accessible for everyone. 
+
+However, some actions are restricted to logged in users. This concers leaving an assessment, giving feedback, reporting users and adding entries to "Gender diverse cultures". Users can have the different roles "User", "Moderator" and "Admin". Only Moderators and Admins are able to see reported users and assesments and the feedback by users.
+
 ## Used Technologies
 The application was bootstrapped with Create-React App, Jest and Typescript. It uses Material-UI as an UI framework. For state management Redux is being used. 
 

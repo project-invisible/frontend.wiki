@@ -7,3 +7,6 @@ However, some actions are restricted to logged in users. This concers leaving an
 The application was bootstrapped with Create-React App, Jest and Typescript. It uses Material-UI as an UI framework. For state management Redux is being used. 
 
 For the creation of the map, react-leaflet and some additional leaflet packages are used. For server communication "fetch" is in use.
+
+## Outlook
+During the contextual design process we developed mutliple ideas that we weren't possible to realize yet. All of these ideas are collected as issues and can be implemented in the future.

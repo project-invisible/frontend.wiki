@@ -8,5 +8,10 @@ The application was bootstrapped with Create-React App, Jest and Typescript. It 
 
 For the creation of the map, react-leaflet and some additional leaflet packages are used. For server communication "fetch" is in use.
 
+To be able to merge a Pull Request, all tests have to be successful. The test are run with Travis. On every change to the master branch, a new build is triggered and the changes are deployed with the help of Travis to the server.
+
+## Internationalization
+Currently, there is no Internaionalization implemented.
+
 ## Outlook
-During the contextual design process we developed mutliple ideas that we weren't possible to realize yet. All of these ideas are collected as issues and can be implemented in the future.
+During the contextual design process we developed mutliple ideas that we weren't possible to realize yet. All of these ideas are collected as issues and we welcome everyone who wants to help implementing them in the future.

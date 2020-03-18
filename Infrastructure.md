@@ -8,7 +8,9 @@ However, some actions are restricted to logged in users. This concers leaving an
 ## Used Technologies
 The application was bootstrapped with Create-React App, Jest and Typescript. It uses Material-UI as an UI framework. For state management Redux is being used. React is being used in version 16.12.0 and hooks are available and used in the application.
 
-For the creation of the map, react-leaflet and some additional leaflet packages are used. For server-side communication the library "fetch" is in use.
+There exists one folder called "types" where all Typescript Interfaces can be found.
+
+For the creation of the map, [react-leaflet](https://react-leaflet.js.org/) and some additional leaflet packages are used. For server-side communication the library "fetch" is in use.
 
 To be able to merge a Pull Request, all tests have to be successful. The test are run with Travis. On every change to the master branch, a new build is triggered and the changes are deployed with the help of Travis to the server.
 
